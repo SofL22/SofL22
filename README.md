@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" width="100%" alt="Sofía Lizano Alfaro — Full-Stack Developer and Aspiring Researcher" />
+  <img src="./banner-animado.svg" width="100%" alt="Sofía Lizano Alfaro — Full-Stack Developer and Aspiring Researcher" />
 </p>
 
 <p align="center">

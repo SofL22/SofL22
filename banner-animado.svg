@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Sofía Lizano Alfaro — Full-Stack Developer and Research-Oriented Engineering Student</title>
+  <desc id="desc">Dark navy and lavender banner with a computational network motif.</desc>
+  <style>
+    .ambient { animation: breathe 9s ease-in-out infinite; }
+    .node-halo { animation: nodePulse 5.4s ease-in-out infinite; }
+    .orbit { transform-origin: 981px 157px; animation: rotateOrbit 24s linear infinite; }
+    .orbit-reverse { transform-origin: 981px 157px; animation: rotateOrbit 36s linear infinite reverse; }
+    .center-core { transform-origin: 981px 157px; animation: corePulse 4.8s ease-in-out infinite; }
+    .signal { animation: signalPulse 4s ease-in-out infinite; }
+    @keyframes breathe { 0%,100% {opacity:.68} 50% {opacity:1} }
+    @keyframes nodePulse { 0%,100% {opacity:.15} 45% {opacity:.85} }
+    @keyframes rotateOrbit { to {transform:rotate(360deg)} }
+    @keyframes corePulse { 0%,100% {transform:scale(1)} 50% {transform:scale(1.18)} }
+    @keyframes signalPulse { 0%,100% {opacity:.5} 50% {opacity:1} }
+    @media (prefers-reduced-motion: reduce) {
+      .ambient,.node-halo,.orbit,.orbit-reverse,.center-core,.signal {animation:none!important}
+      .motion-only {display:none}
+    }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101827"/><stop offset="1" stop-color="#282039"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#75c7d7"/><stop offset="1" stop-color="#bca7ff"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#7963b8" stop-opacity=".26"/><stop offset="1" stop-color="#7963b8" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#bca7ff" stroke-opacity=".09"/></pattern>
+    <radialGradient id="nodeGlow"><stop stop-color="#bca7ff" stop-opacity=".54"/><stop offset="1" stop-color="#bca7ff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="coreGlow"><stop stop-color="#75c7d7" stop-opacity=".36"/><stop offset="1" stop-color="#75c7d7" stop-opacity="0"/></radialGradient>
+    <linearGradient id="scan"><stop stop-color="#75c7d7" stop-opacity="0"/><stop offset=".5" stop-color="#f4f1ff" stop-opacity=".85"/><stop offset="1" stop-color="#bca7ff" stop-opacity="0"/></linearGradient>
+    <clipPath id="lineClip"><rect x="53" y="185" width="660" height="2" rx="1"/></clipPath>
+    <clipPath id="clip"><rect x="1" y="1" width="1198" height="318" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <ellipse class="ambient" cx="1000" cy="158" rx="300" ry="245" fill="url(#glow)"/>
+    <rect x="785" width="415" height="320" fill="url(#grid)"/>
+    <g fill="none" stroke="#bca7ff" stroke-opacity=".37" stroke-width="1.5">
+      <path d="M946 36 1060 61 1123 151 1074 251 966 280 865 214 842 105 946 36Z M946 36 966 280 M842 105 1123 151 M1060 61 865 214 M946 36 1074 251 M842 105 1074 251 M1060 61 966 280"/>
+      <path d="M842 105 800 65 M1123 151 1170 111 M1074 251 1155 285 M865 214 817 264" stroke-dasharray="4 7"/>
+      <circle cx="981" cy="157" r="69" stroke-opacity=".19"/>
+      <circle cx="981" cy="157" r="94" stroke-opacity=".13"/>
+    </g>
+    <g aria-hidden="true">
+      <circle cx="981" cy="157" r="43" fill="url(#coreGlow)" class="ambient"/>
+      <g class="orbit" fill="none" stroke="#bca7ff" stroke-width="1.6" opacity=".48"><circle cx="981" cy="157" r="94" stroke-dasharray="24 567" stroke-linecap="round"/><circle cx="981" cy="157" r="94" stroke-dasharray="3 588" stroke-dashoffset="-170" stroke-linecap="round"/></g>
+      <g class="orbit-reverse" fill="none" stroke="#75c7d7" stroke-width="1.4" opacity=".45"><circle cx="981" cy="157" r="69" stroke-dasharray="18 416" stroke-linecap="round"/><circle cx="981" cy="157" r="69" stroke-dasharray="3 431" stroke-dashoffset="-210" stroke-linecap="round"/></g>
+      <g class="motion-only" fill="none" stroke="#75c7d7" stroke-width="1.1">
+        <circle cx="981" cy="157" r="10" opacity="0"><animate attributeName="r" values="10;61" dur="4.8s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.46;0" keyTimes="0;.19;1" dur="4.8s" begin="0s" repeatCount="indefinite"/></circle>
+        <circle cx="981" cy="157" r="10" opacity="0"><animate attributeName="r" values="10;61" dur="4.8s" begin="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.46;0" keyTimes="0;.19;1" dur="4.8s" begin="2.4s" repeatCount="indefinite"/></circle>
+      </g>
+      <circle cx="946" cy="36" r="18" fill="url(#nodeGlow)" opacity=".15" class="node-halo" style="animation-delay:-0.00s"/>
+      <circle cx="1060" cy="61" r="18" fill="url(#nodeGlow)" opacity=".15" class="node-halo" style="animation-delay:-0.71s"/>
+      <circle cx="1123" cy="151" r="18" fill="url(#nodeGlow)" opacity=".15" class="node-halo" style="animation-delay:-1.42s"/>
+      <circle cx="1074" cy="251" r="18" fill="url(#nodeGlow)" opacity=".15" class="node-halo" style="animation-delay:-2.13s"/>
+      <circle cx="966" cy="280" r="18" fill="url(#nodeGlow)" opacity=".15" class="node-halo" style="animation-delay:-2.84s"/>
+      <circle cx="865" cy="214" r="18" fill="url(#nodeGlow)" opacity=".15" class="node-halo" style="animation-delay:-3.55s"/>
+      <circle cx="842" cy="105" r="18" fill="url(#nodeGlow)" opacity=".15" class="node-halo" style="animation-delay:-4.26s"/>
+      <g class="motion-only">
+        <g opacity="0"><circle r="9" fill="url(#nodeGlow)"/><circle r="2.7" fill="#75c7d7"/><animateMotion path="M842 105 L1123 151 L1074 251" dur="8.3s" begin="-0.00s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;.9;0" keyTimes="0;.12;.8;1" dur="8.3s" begin="-0.00s" repeatCount="indefinite"/></g>
+        <g opacity="0"><circle r="9" fill="url(#nodeGlow)"/><circle r="2.7" fill="#bca7ff"/><animateMotion path="M946 36 L966 280 L865 214" dur="7.4s" begin="-1.13s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;.9;0" keyTimes="0;.12;.8;1" dur="7.4s" begin="-1.13s" repeatCount="indefinite"/></g>
+        <g opacity="0"><circle r="9" fill="url(#nodeGlow)"/><circle r="2.7" fill="#75c7d7"/><animateMotion path="M1060 61 L865 214 L842 105" dur="9.1s" begin="-2.26s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;.9;0" keyTimes="0;.12;.8;1" dur="9.1s" begin="-2.26s" repeatCount="indefinite"/></g>
+        <g opacity="0"><circle r="9" fill="url(#nodeGlow)"/><circle r="2.7" fill="#bca7ff"/><animateMotion path="M946 36 L1074 251 L1155 285" dur="8.7s" begin="-3.39s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;.9;0" keyTimes="0;.12;.8;1" dur="8.7s" begin="-3.39s" repeatCount="indefinite"/></g>
+        <g opacity="0"><circle r="9" fill="url(#nodeGlow)"/><circle r="2.7" fill="#75c7d7"/><animateMotion path="M1123 151 L1170 111" dur="5.6s" begin="-4.52s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;.9;0" keyTimes="0;.12;.8;1" dur="5.6s" begin="-4.52s" repeatCount="indefinite"/></g>
+      </g>
+    </g>
+    <g fill="#bca7ff"><circle cx="946" cy="36" r="5"/><circle cx="1060" cy="61" r="6"/><circle cx="1123" cy="151" r="5"/><circle cx="1074" cy="251" r="6"/><circle cx="966" cy="280" r="4"/><circle cx="865" cy="214" r="5"/><circle cx="842" cy="105" r="4"/></g>
+    <circle class="center-core" cx="981" cy="157" r="8" fill="#75c7d7"/>
+    <rect class="signal" x="52" y="40" width="34" height="3" rx="1.5" fill="#75c7d7"/>
+    <text x="98" y="46" fill="#9dd4de" font-family="Arial, sans-serif" font-size="15" letter-spacing="3">SOFTWARE / SCIENCE / TECHNOLOGY</text>
+    <text x="50" y="116" fill="#f4f1ff" font-family="Arial, sans-serif" font-weight="700" font-size="55">Sofía Lizano Alfaro</text>
+    <text x="53" y="158" fill="#c8b9f8" font-family="Arial, sans-serif" font-size="25">Full-Stack Developer &amp; Aspiring Researcher</text>
+    <rect x="53" y="185" width="660" height="2" rx="1" fill="url(#accent)" opacity=".85"/>
+    <g clip-path="url(#lineClip)" class="motion-only" aria-hidden="true"><rect x="-110" y="185" width="110" height="2" fill="url(#scan)"><animate attributeName="x" values="-110;-110;713;713" keyTimes="0;.38;.76;1" dur="9s" repeatCount="indefinite"/></rect></g>
+    <text x="53" y="221" fill="#c5cbd9" font-family="Arial, sans-serif" font-size="20">Information Systems Engineering · Universidad Nacional</text>
+    <text x="53" y="270" fill="#91a4c0" font-family="Arial, sans-serif" font-size="16" letter-spacing="1.5">COSTA RICA  /  BUILD. EXPLORE. RESEARCH.</text>
+  </g>
+  <rect x="1" y="1" width="1198" height="318" rx="18" fill="none" stroke="#7865a9" stroke-opacity=".65" stroke-width="2"/>
+</svg>

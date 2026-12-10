@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Sofía Lizano Alfaro — Full-Stack Developer and Research-Oriented Engineering Student</title>
+  <desc id="desc">Dark navy and lavender banner with a computational network motif.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101827"/><stop offset="1" stop-color="#282039"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#75c7d7"/><stop offset="1" stop-color="#bca7ff"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#7963b8" stop-opacity=".26"/><stop offset="1" stop-color="#7963b8" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#bca7ff" stroke-opacity=".09"/></pattern>
+    <clipPath id="clip"><rect x="1" y="1" width="1198" height="318" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <ellipse cx="1000" cy="158" rx="300" ry="245" fill="url(#glow)"/>
+    <rect x="785" width="415" height="320" fill="url(#grid)"/>
+    <g fill="none" stroke="#bca7ff" stroke-opacity=".37" stroke-width="1.5">
+      <path d="M946 36 1060 61 1123 151 1074 251 966 280 865 214 842 105 946 36Z M946 36 966 280 M842 105 1123 151 M1060 61 865 214 M946 36 1074 251 M842 105 1074 251 M1060 61 966 280"/>
+      <path d="M842 105 800 65 M1123 151 1170 111 M1074 251 1155 285 M865 214 817 264" stroke-dasharray="4 7"/>
+      <circle cx="981" cy="157" r="69" stroke-opacity=".19"/>
+      <circle cx="981" cy="157" r="94" stroke-opacity=".13"/>
+    </g>
+    <g fill="#bca7ff"><circle cx="946" cy="36" r="5"/><circle cx="1060" cy="61" r="6"/><circle cx="1123" cy="151" r="5"/><circle cx="1074" cy="251" r="6"/><circle cx="966" cy="280" r="4"/><circle cx="865" cy="214" r="5"/><circle cx="842" cy="105" r="4"/></g>
+    <circle cx="981" cy="157" r="8" fill="#75c7d7"/>
+    <rect x="52" y="40" width="34" height="3" rx="1.5" fill="#75c7d7"/>
+    <text x="98" y="46" fill="#9dd4de" font-family="Arial, sans-serif" font-size="15" letter-spacing="3">SOFTWARE / SCIENCE / TECHNOLOGY</text>
+    <text x="50" y="116" fill="#f4f1ff" font-family="Arial, sans-serif" font-weight="700" font-size="55">Sofía Lizano Alfaro</text>
+    <text x="53" y="158" fill="#c8b9f8" font-family="Arial, sans-serif" font-size="25">Full-Stack Developer &amp; Aspiring Researcher</text>
+    <rect x="53" y="185" width="660" height="2" rx="1" fill="url(#accent)" opacity=".85"/>
+    <text x="53" y="221" fill="#c5cbd9" font-family="Arial, sans-serif" font-size="20">Information Systems Engineering · Universidad Nacional</text>
+    <text x="53" y="270" fill="#91a4c0" font-family="Arial, sans-serif" font-size="16" letter-spacing="1.5">COSTA RICA  /  BUILD. EXPLORE. RESEARCH.</text>
+  </g>
+  <rect x="1" y="1" width="1198" height="318" rx="18" fill="none" stroke="#7865a9" stroke-opacity=".65" stroke-width="2"/>
+</svg>

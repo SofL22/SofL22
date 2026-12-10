@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/TU_USUARIO/">
+  <a href="https://linkedin.com/in/sofia-lizano-alfaro">
     <img src="https://img.shields.io/badge/LinkedIn-7463A5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:TU_CORREO">
+  <a href="mailto:sofilizanoalfaro@gmail.com">
     <img src="https://img.shields.io/badge/Contact-38485E?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Contact" />
   </a>
   <a href="https://github.com/SofL22?tab=repositories">
